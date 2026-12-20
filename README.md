@@ -65,7 +65,7 @@ Just learning, creating, breaking things, fixing them, and enjoying the whole ch
 <div align="center">
 
 <img
-  src="./assets/ai-progress.svg?v=138"
+  src="./assets/ai-progress.svg?v=139"
   alt="AI Engineering Progress"
   width="100%"
 />
